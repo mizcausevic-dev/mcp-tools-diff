@@ -1,0 +1,29 @@
+{
+  "tools": [
+    {
+      "name": "lookup_invoice",
+      "description": "Read an invoice by id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "invoice_id": { "type": "string" } },
+        "required": ["invoice_id"]
+      }
+    },
+    {
+      "name": "list_invoices",
+      "description": "List invoices for a customer.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "customer_id": { "type": "string" },
+          "since": { "type": "string" }
+        },
+        "required": ["customer_id"]
+      }
+    },
+    {
+      "name": "deprecated_thing",
+      "description": "Old endpoint."
+    }
+  ]
+}

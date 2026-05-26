@@ -1,0 +1,32 @@
+{
+  "tools": [
+    {
+      "name": "lookup_invoice",
+      "description": "Read an invoice by id (with line items).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "invoice_id": { "type": "string" },
+          "include_line_items": { "type": "boolean" }
+        },
+        "required": ["invoice_id"]
+      }
+    },
+    {
+      "name": "list_invoices",
+      "description": "List invoices for a customer.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "customer_id": { "type": "string" },
+          "since": { "type": "string" }
+        },
+        "required": ["customer_id", "since"]
+      }
+    },
+    {
+      "name": "issue_refund",
+      "description": "Issue a refund (requires human approval)."
+    }
+  ]
+}
